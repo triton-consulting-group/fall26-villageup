@@ -7,6 +7,8 @@ export const NAV_LINKS = [
   { to: "/what-we-do", label: "What We Do" },
   { to: "/impact", label: "Impact" },
   { to: "/our-supporters", label: "Our Supporters" },
+  { to: "/take-action", label: "Take Action" },
+  { to: "/contact", label: "Contact Us" },
 ];
 
 export default function Header() {

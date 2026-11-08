@@ -794,3 +794,134 @@ p {
 .simple-page .button {
   margin-top: 24px;
 }
+
+/* ==========================================================================
+   Take Action + Contact pages  (append to your existing stylesheet)
+   ========================================================================== */
+
+/* Section headings on the Take Action page */
+.take-action__heading {
+  margin-top: 8px;
+  margin-bottom: 20px;
+  font-size: 30px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+/* Donate card */
+.donate-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 20px;
+  max-width: 440px;
+  padding: 24px;
+  border: 1px solid var(--cream-line);
+  border-radius: var(--radius);
+  background: var(--white);
+}
+.donate-card p {
+  font-size: 13px;
+  line-height: 1.6;
+  color: var(--ink-soft);
+}
+
+/* Volunteer cards (on the sky section) */
+.section--sky .eyebrow {
+  color: var(--navy);
+}
+.volunteer-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 16px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.volunteer-card {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 20px;
+  border: 1px solid rgba(0, 49, 83, 0.25);
+  border-radius: var(--radius);
+  background: rgba(255, 255, 255, 0.14);
+}
+.volunteer-card__icon {
+  width: 36px;
+  height: 36px;
+  border-radius: var(--radius);
+  background: var(--white);
+  color: var(--blue);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.volunteer-card h3 {
+  font-size: 17px;
+  font-weight: 700;
+}
+.volunteer-card p {
+  font-size: 13px;
+  line-height: 1.6;
+  color: var(--ink-soft);
+}
+
+/* Contact hero: text left, info cards right */
+.hero__inner--contact {
+  grid-template-columns: minmax(0, 1.7fr) minmax(0, 1fr);
+  align-items: start;
+}
+.hero__inner--contact .hero__blurb {
+  max-width: 640px;
+}
+.hero__inner--contact .hero__blurb + .hero__blurb {
+  margin-top: 20px;
+}
+@media (max-width: 800px) {
+  .hero__inner--contact {
+    grid-template-columns: 1fr;
+  }
+}
+
+.contact-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.contact-card {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 22px;
+  border: 1px solid var(--on-navy-muted);
+  border-radius: var(--radius);
+  background: rgba(255, 255, 255, 0.04);
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--on-navy);
+}
+.contact-card strong {
+  color: var(--white);
+}
+.contact-card a {
+  color: var(--on-navy);
+}
+.contact-card__icon {
+  width: 36px;
+  height: 36px;
+  border-radius: var(--radius);
+  background: var(--sky-tint);
+  color: var(--blue);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.contact__photo {
+  min-height: 280px;
+  background: var(--navy);
+}
