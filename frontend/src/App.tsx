@@ -8,6 +8,9 @@ import NotFoundPage from "./pages/NotFoundPage";
 import WhatWeDoPage from "./pages/WhatWeDoPage";
 import ContactPage from "./pages/Contactpage";
 import TakeActionPage from "./pages/Takeactionpage";
+import OurImpactPage from "./pages/OurImpactPage";
+import OurSupportersPage from "./pages/OurSupportersPage";
+import WhoWeArePage from "./pages/WhoWeArePage";
 
 // Scroll to the top on page change, or to #section when the link has a hash.
 function ScrollManager() {
@@ -34,12 +37,12 @@ export default function App() {
         <Routes>
           <Route path="/" element={<HomePage />} />
           <Route path="/what-we-do" element={<WhatWeDoPage />} />
-          <Route path="/who-we-are" element={<ComingSoonPage title="Who We Are" />} />
-          <Route path="/impact" element={<ComingSoonPage title="Impact" />} />
+          <Route path="/who-we-are" element={<WhoWeArePage title="Who We Are" />} />
+          <Route path="/impact" element={<OurImpactPage title="Impact" />} />
           <Route path="/our-supporters" element={<TakeActionPage />} />
           <Route path="/donate" element={<ComingSoonPage title="Donate" />} />
           <Route path="*" element={<NotFoundPage />} />
-          <Route path="/our-supporters" element={<ComingSoonPage title="Our Supporters" />} />
+          <Route path="/our-supporters" element={<OurSupportersPage title="Our Supporters" />} />
           <Route path="/take-action" element={<TakeActionPage />} />
           <Route path="/contact" element={<ContactPage />} />
 
