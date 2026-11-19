@@ -2,10 +2,13 @@ import { useEffect } from "react";
 import { Route, Routes, useLocation } from "react-router-dom";
 import Footer from "./components/Footer";
 import Header from "./components/Header";
-import ComingSoonPage from "./pages/ComingSoonPage";
 import HomePage from "./pages/HomePage";
 import NotFoundPage from "./pages/NotFoundPage";
 import WhatWeDoPage from "./pages/WhatWeDoPage";
+import WhoWeArePage from "./pages/WhoWeArePage";
+import OurImpactPage from "./pages/OurImpactPage";
+import OurSupportersPage from "./pages/OurSupportersPage";
+import DonatePage from "./pages/DonatePage";
 import ContactPage from "./pages/Contactpage";
 import TakeActionPage from "./pages/Takeactionpage";
 
@@ -34,15 +37,13 @@ export default function App() {
         <Routes>
           <Route path="/" element={<HomePage />} />
           <Route path="/what-we-do" element={<WhatWeDoPage />} />
-          <Route path="/who-we-are" element={<ComingSoonPage title="Who We Are" />} />
-          <Route path="/impact" element={<ComingSoonPage title="Impact" />} />
-          <Route path="/our-supporters" element={<TakeActionPage />} />
-          <Route path="/donate" element={<ComingSoonPage title="Donate" />} />
-          <Route path="*" element={<NotFoundPage />} />
-          <Route path="/our-supporters" element={<ComingSoonPage title="Our Supporters" />} />
+          <Route path="/who-we-are" element={<WhoWeArePage />} />
+          <Route path="/impact" element={<OurImpactPage />} />
+          <Route path="/our-supporters" element={<OurSupportersPage />} />
+          <Route path="/donate" element={<DonatePage />} />
           <Route path="/take-action" element={<TakeActionPage />} />
           <Route path="/contact" element={<ContactPage />} />
-
+          <Route path="*" element={<NotFoundPage />} />
         </Routes>
       </main>
       <Footer />

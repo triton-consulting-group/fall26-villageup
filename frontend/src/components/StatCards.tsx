@@ -1,10 +1,18 @@
 import { api, useApi } from "../api";
 
-export default function StatCards() {
+interface Props {
+  /** "standalone": no hero above reserving overlap space, so sit in normal flow. */
+  variant?: "standalone";
+}
+
+export default function StatCards({ variant }: Props = {}) {
   const { data: stats } = useApi(api.stats);
 
   return (
-    <section className="stat-cards" aria-label="Our impact in numbers">
+    <section
+      className={`stat-cards${variant ? ` stat-cards--${variant}` : ""}`}
+      aria-label="Our impact in numbers"
+    >
       <div className="container">
         <ul className="stat-cards__grid">
           {(stats ?? []).map((stat) => (

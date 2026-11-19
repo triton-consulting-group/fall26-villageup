@@ -1,6 +1,6 @@
 import { Link } from "react-router-dom";
 import { api, useApi } from "../api";
-import type { ProgramIcon as IconName } from "../types";
+import type { Program, ProgramIcon as IconName } from "../types";
 
 const ICON_PATHS: Record<IconName, string[]> = {
   chat: ["M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z", "M8.5 11h.01M12 11h.01M15.5 11h.01"],
@@ -26,15 +26,20 @@ function ProgramIcon({ name }: { name: IconName }) {
 }
 
 interface Props {
-  columns: 2 | 4;
+  columns: 1 | 2 | 4;
+  /** Restrict the grid to these program slugs, in that order. */
+  only?: string[];
 }
 
-export default function ProgramGrid({ columns }: Props) {
+export default function ProgramGrid({ columns, only }: Props) {
   const { data: programs } = useApi(api.programs);
+  const shown: Program[] = only
+    ? only.map((slug) => programs?.find((p) => p.slug === slug)).filter((p): p is Program => p != null)
+    : programs ?? [];
 
   return (
     <ul className={`program-grid program-grid--${columns}`}>
-      {(programs ?? []).map((program) => (
+      {shown.map((program) => (
         <li key={program.slug}>
           <article className="program-card" id={program.slug}>
             <ProgramIcon name={program.icon} />
