@@ -6,10 +6,7 @@ export default function Footer() {
       <div className="container">
         <div className="site-footer__top">
           <div className="site-footer__brand">
-            {/* TODO: replace with the white logo from Figma */}
-            <span className="site-footer__mark" aria-hidden="true">
-              VU
-            </span>
+            <img className="site-footer__mark" src="/images/village-up-logo.png" alt="" aria-hidden="true" />
             <span className="site-footer__name">VILLAGE UP</span>
             <span className="site-footer__tagline">*footer stuff*</span>
           </div>
