@@ -6,7 +6,9 @@ export default function Footer() {
       <div className="container">
         <div className="site-footer__top">
           <div className="site-footer__brand">
-            <img className="site-footer__mark" src="/images/village-up-logo.png" alt="" aria-hidden="true" />
+            <span className="site-footer__mark">
+              <img src="/images/village-up-logo.png" alt="" aria-hidden="true" />
+            </span>
             <span className="site-footer__name">VILLAGE UP</span>
             <span className="site-footer__tagline">*footer stuff*</span>
           </div>

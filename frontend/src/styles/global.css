@@ -740,11 +740,22 @@ p {
   gap: 8px;
 }
 .site-footer__mark {
-  height: 56px;
-  width: auto;
-  padding: 8px 12px;
-  border-radius: var(--radius-sm);
-  background: var(--white);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: var(--cream);
+  flex-shrink: 0;
+}
+.site-footer__mark img {
+  width: 44px;
+  height: 44px;
+  object-fit: contain;
+  /* The source file has a white square background; multiply drops white out
+     against the cream circle so only the mark itself shows. */
+  mix-blend-mode: multiply;
 }
 .site-footer__name {
   font-size: 16px;
