@@ -1,6 +1,6 @@
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import { createApp } from "./app.js";
+import { createApp } from "./expressApp.js";
 import { createFileStore, createMemoryStore } from "./store/subscribers.js";
 
 const port = Number(process.env.PORT ?? 4000);

@@ -1,6 +1,6 @@
 import request from "supertest";
 import { beforeEach, describe, expect, it } from "vitest";
-import { createApp } from "./app.js";
+import { createApp } from "./expressApp.js";
 import { createMemoryStore, type SubscriberStore } from "./store/subscribers.js";
 
 let store: SubscriberStore;
