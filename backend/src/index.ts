@@ -1,5 +1,8 @@
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+// ponytail: Vercel's Express auto-detection requires the entry file itself
+// to import "express", even though createApp() (in expressApp.ts) builds it.
+import express from "express";
 import { createApp } from "./expressApp.js";
 import { createFileStore, createMemoryStore } from "./store/subscribers.js";
 
@@ -13,7 +16,7 @@ const store = process.env.VERCEL
   ? createMemoryStore()
   : createFileStore(path.resolve(here, "../data/subscribers.json"));
 
-const app = createApp({ store, clientOrigin });
+const app: ReturnType<typeof express> = createApp({ store, clientOrigin });
 
 if (!process.env.VERCEL) {
   app.listen(port, () => {
