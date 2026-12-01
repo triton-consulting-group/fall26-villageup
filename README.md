@@ -83,3 +83,5 @@ Unless a developer tells you to, leave these alone — they control how the site
 - `package.json`, `package-lock.json`
 - The `node_modules`, `dist`, or `.git` folders
 - Anything in `backend/src` other than `backend/src/data/content.ts`
+
+
